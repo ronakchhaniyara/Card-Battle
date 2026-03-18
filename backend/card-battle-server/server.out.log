@@ -1,0 +1,10 @@
+
+╔══════════════════════════════════════╗
+║     CARD BATTLE SERVER RUNNING       ║
+╠══════════════════════════════════════╣
+║  Port: 5000                            ║
+║  Local: http://localhost:5000          ║
+║  CORS: All origins allowed           ║
+║  Transports: polling, websocket      ║
+╚══════════════════════════════════════╝
+
